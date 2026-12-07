@@ -8,7 +8,7 @@
     "public": ".",
     "ignore": [
       "firebase.json", "**/.*", "**/node_modules/**",
-      "*.py", "*.md", "LICENSE.txt", "firestore.rules", "functions-payments/**", "functions-ai/**",
+      "*.py", "*.md", "LICENSE.txt", "firestore.rules", "functions-payments/**", "functions-ai/**", "pro-helper.html",
       "regression-tests.js", "test.html", "repertory_fixed.json"
     ],
     "cleanUrls": false,
