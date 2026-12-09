@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pro helper (private)</title>
+<style>body{font-family:Arial,sans-serif;max-width:560px;margin:24px auto;padding:0 14px;line-height:1.5}
+input,select,button{font-size:1rem;padding:9px;margin:4px 0;width:100%;box-sizing:border-box}
+.box{background:#f1f5f2;border-radius:10px;padding:12px;margin:10px 0;word-break:break-all;font-family:monospace}</style></head><body>
+<h2>Pro helper</h2>
+<p>Open this file on your own computer (double-click). It makes the numbers you paste into Firebase.</p>
+<label>Plan</label>
+<select id="plan"><option value="30">Pro — 1 month (30 days)</option><option value="365">Pro — 12 months (365 days)</option><option value="custom">Custom days</option></select>
+<input id="days" type="number" value="30" placeholder="days" style="display:none">
+<button id="go">Make numbers</button>
+<div id="out"></div>
+<script>
+var plan=document.getElementById('plan'),days=document.getElementById('days');
+plan.onchange=function(){days.style.display=plan.value==='custom'?'block':'none';};
+document.getElementById('go').onclick=function(){
+  var d=plan.value==='custom'?Number(days.value):Number(plan.value);
+  if(!(d>0)){return;}
+  var id=d>=300?'pro_yearly':'pro_monthly';
+  var ms=Date.now()+d*86400000;
+  document.getElementById('out').innerHTML=
+   '<p>In Firestore → <b>subscriptions</b> → Add document. Document ID = the customer\'s <b>ID</b> (from their message). Add these fields:</p>'+
+   '<div class="box">status = <b>active</b> (string)<br>plan = <b>pro</b> (string)<br>planId = <b>'+id+'</b> (string)<br>aiLimit = <b>300</b> (number)<br>expiresAtMs = <b>'+ms+'</b> (number)</div>'+
+   '<p>Pro ends on: <b>'+new Date(ms).toDateString()+'</b></p>';
+};
+</script></body></html>
