@@ -42,7 +42,11 @@
       "accounts": [
         {
           "name": "Bank transfer",
-          "lines": []
+          "lines": [
+            "Bank: Bank AL Habib",
+            "Account title: Sagheer Ahmed",
+            "Account no: 1363 0095 0051 1601 2"
+          ]
         },
         {
           "name": "Easypaisa",
