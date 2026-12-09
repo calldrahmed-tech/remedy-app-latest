@@ -46,16 +46,22 @@
         },
         {
           "name": "Easypaisa",
-          "lines": []
+          "lines": [
+            "Account title: Sagheer Ahmed",
+            "Number: 0345 1111314"
+          ]
         },
         {
           "name": "JazzCash",
-          "lines": []
+          "lines": [
+            "Account title: Sagheer Ahmed",
+            "Number: 0345 1111314"
+          ]
         }
       ]
     },
     "other": "Outside Pakistan? Message us and we will send you a way to pay, for example an international bank transfer.",
-    "whatsapp": "",
+    "whatsapp": "923451111314",
     "email": ""
   }
 }
