@@ -1662,6 +1662,18 @@
         {
           "id": "arg-n",
           "grade": 3
+        },
+        {
+          "id": "gels",
+          "grade": 2
+        },
+        {
+          "id": "med",
+          "grade": 2
+        },
+        {
+          "id": "iod",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -1950,6 +1962,14 @@
         {
           "id": "graph",
           "grade": 3
+        },
+        {
+          "id": "puls",
+          "grade": 2
+        },
+        {
+          "id": "calc-c",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -2077,6 +2097,14 @@
         {
           "id": "arn",
           "grade": 3
+        },
+        {
+          "id": "bapt",
+          "grade": 2
+        },
+        {
+          "id": "rhus-t",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -2116,6 +2144,30 @@
         {
           "id": "kali-c",
           "grade": 1
+        },
+        {
+          "id": "ars-alb",
+          "grade": 2
+        },
+        {
+          "id": "lyc",
+          "grade": 2
+        },
+        {
+          "id": "phos",
+          "grade": 2
+        },
+        {
+          "id": "puls",
+          "grade": 2
+        },
+        {
+          "id": "stram",
+          "grade": 2
+        },
+        {
+          "id": "hyos",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -2410,6 +2462,14 @@
         {
           "id": "val",
           "grade": 3
+        },
+        {
+          "id": "ign",
+          "grade": 2
+        },
+        {
+          "id": "cham",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -2487,6 +2547,18 @@
         {
           "id": "calc-ars",
           "grade": 3
+        },
+        {
+          "id": "ars-alb",
+          "grade": 2
+        },
+        {
+          "id": "phos",
+          "grade": 2
+        },
+        {
+          "id": "gels",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -2537,6 +2609,18 @@
         {
           "id": "lac-c",
           "grade": 2
+        },
+        {
+          "id": "psor",
+          "grade": 1
+        },
+        {
+          "id": "sulph",
+          "grade": 1
+        },
+        {
+          "id": "aur",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -2615,6 +2699,22 @@
         {
           "id": "lyss",
           "grade": 3
+        },
+        {
+          "id": "stram",
+          "grade": 2
+        },
+        {
+          "id": "hyos",
+          "grade": 2
+        },
+        {
+          "id": "bell",
+          "grade": 2
+        },
+        {
+          "id": "canth",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -2665,6 +2765,22 @@
         {
           "id": "rheum",
           "grade": 3
+        },
+        {
+          "id": "cham",
+          "grade": 2
+        },
+        {
+          "id": "cina",
+          "grade": 2
+        },
+        {
+          "id": "bry",
+          "grade": 1
+        },
+        {
+          "id": "ant-t",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -3103,6 +3219,30 @@
         {
           "id": "hell",
           "grade": 3
+        },
+        {
+          "id": "op",
+          "grade": 2
+        },
+        {
+          "id": "bell",
+          "grade": 2
+        },
+        {
+          "id": "stram",
+          "grade": 2
+        },
+        {
+          "id": "hyos",
+          "grade": 2
+        },
+        {
+          "id": "apis",
+          "grade": 1
+        },
+        {
+          "id": "zinc",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -3281,6 +3421,22 @@
         {
           "id": "asar",
           "grade": 3
+        },
+        {
+          "id": "nux-v",
+          "grade": 2
+        },
+        {
+          "id": "coff",
+          "grade": 2
+        },
+        {
+          "id": "bell",
+          "grade": 2
+        },
+        {
+          "id": "sil",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -3686,6 +3842,18 @@
         {
           "id": "cina",
           "grade": 3
+        },
+        {
+          "id": "cham",
+          "grade": 2
+        },
+        {
+          "id": "ant-c",
+          "grade": 2
+        },
+        {
+          "id": "ant-t",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -4078,6 +4246,14 @@
         {
           "id": "tub",
           "grade": 3
+        },
+        {
+          "id": "med",
+          "grade": 2
+        },
+        {
+          "id": "calc-p",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -4154,6 +4330,10 @@
         {
           "id": "bor",
           "grade": 3
+        },
+        {
+          "id": "gels",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -4260,6 +4440,14 @@
         {
           "id": "con",
           "grade": 3
+        },
+        {
+          "id": "ph-ac",
+          "grade": 2
+        },
+        {
+          "id": "ign",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -4333,6 +4521,18 @@
         {
           "id": "op",
           "grade": 3
+        },
+        {
+          "id": "acon",
+          "grade": 2
+        },
+        {
+          "id": "gels",
+          "grade": 2
+        },
+        {
+          "id": "hyos",
+          "grade": 2
         }
       ],
       "category": "Mind",
@@ -7332,6 +7532,14 @@
         {
           "id": "ars-alb",
           "grade": 2
+        },
+        {
+          "id": "bry",
+          "grade": 1
+        },
+        {
+          "id": "psor",
+          "grade": 1
         }
       ],
       "category": "Mind",
@@ -8528,6 +8736,10 @@
         {
           "id": "op",
           "grade": 2
+        },
+        {
+          "id": "nux-m",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -8620,6 +8832,10 @@
         {
           "id": "cact",
           "grade": 3
+        },
+        {
+          "id": "lil-tig",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -9060,6 +9276,14 @@
         {
           "id": "stram",
           "grade": 1
+        },
+        {
+          "id": "bell",
+          "grade": 2
+        },
+        {
+          "id": "cic",
+          "grade": 1
         }
       ],
       "rubricType": "keynote"
@@ -9179,6 +9403,10 @@
         {
           "id": "caust",
           "grade": 3
+        },
+        {
+          "id": "staph",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -9219,6 +9447,14 @@
         {
           "id": "arg-n",
           "grade": 2
+        },
+        {
+          "id": "lyc",
+          "grade": 2
+        },
+        {
+          "id": "ph-ac",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -9327,6 +9563,14 @@
         {
           "id": "nat-c",
           "grade": 2
+        },
+        {
+          "id": "rhod",
+          "grade": 2
+        },
+        {
+          "id": "sep",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -9383,6 +9627,14 @@
         {
           "id": "sep",
           "grade": 3
+        },
+        {
+          "id": "phos",
+          "grade": 2
+        },
+        {
+          "id": "nat-c",
+          "grade": 1
         }
       ],
       "rubricType": "keynote"
@@ -9402,6 +9654,14 @@
         },
         {
           "id": "nat-mur",
+          "grade": 1
+        },
+        {
+          "id": "sep",
+          "grade": 2
+        },
+        {
+          "id": "calc-c",
           "grade": 1
         }
       ],
@@ -9459,6 +9719,14 @@
         {
           "id": "caps",
           "grade": 3
+        },
+        {
+          "id": "ph-ac",
+          "grade": 2
+        },
+        {
+          "id": "ign",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -9499,6 +9767,10 @@
         {
           "id": "ars-alb",
           "grade": 1
+        },
+        {
+          "id": "nux-v",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -9519,6 +9791,10 @@
         {
           "id": "cann-i",
           "grade": 1
+        },
+        {
+          "id": "arg-n",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -9679,6 +9955,14 @@
         {
           "id": "verat",
           "grade": 1
+        },
+        {
+          "id": "sulph",
+          "grade": 1
+        },
+        {
+          "id": "plat",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -9745,6 +10029,14 @@
         {
           "id": "lach",
           "grade": 2
+        },
+        {
+          "id": "rhus-t",
+          "grade": 1
+        },
+        {
+          "id": "kali-br",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -9765,6 +10057,14 @@
         {
           "id": "anac",
           "grade": 1
+        },
+        {
+          "id": "stram",
+          "grade": 2
+        },
+        {
+          "id": "verat",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -9784,6 +10084,14 @@
         },
         {
           "id": "caust",
+          "grade": 1
+        },
+        {
+          "id": "lach",
+          "grade": 1
+        },
+        {
+          "id": "nux-v",
           "grade": 1
         }
       ],
@@ -9856,6 +10164,10 @@
         },
         {
           "id": "ign",
+          "grade": 1
+        },
+        {
+          "id": "ph-ac",
           "grade": 1
         }
       ],
@@ -10028,6 +10340,10 @@
         {
           "id": "thuj",
           "grade": 3
+        },
+        {
+          "id": "ign",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -10164,6 +10480,10 @@
         {
           "id": "cocc",
           "grade": 3
+        },
+        {
+          "id": "nux-v",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -10180,6 +10500,10 @@
         {
           "id": "cocc",
           "grade": 2
+        },
+        {
+          "id": "nux-v",
+          "grade": 1
         }
       ],
       "rubricType": "keynote"
@@ -10240,6 +10564,18 @@
         {
           "id": "plat",
           "grade": 1
+        },
+        {
+          "id": "hyos",
+          "grade": 2
+        },
+        {
+          "id": "phos",
+          "grade": 2
+        },
+        {
+          "id": "lil-tig",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -10307,6 +10643,14 @@
         },
         {
           "id": "bor",
+          "grade": 1
+        },
+        {
+          "id": "bell",
+          "grade": 1
+        },
+        {
+          "id": "stram",
           "grade": 1
         }
       ],
@@ -10440,6 +10784,14 @@
         {
           "id": "cann-i",
           "grade": 1
+        },
+        {
+          "id": "nux-m",
+          "grade": 2
+        },
+        {
+          "id": "puls",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -10459,6 +10811,10 @@
         },
         {
           "id": "psor",
+          "grade": 1
+        },
+        {
+          "id": "ars-alb",
           "grade": 1
         }
       ],
@@ -10543,6 +10899,18 @@
         },
         {
           "id": "gels",
+          "grade": 1
+        },
+        {
+          "id": "sep",
+          "grade": 1
+        },
+        {
+          "id": "sil",
+          "grade": 1
+        },
+        {
+          "id": "ign",
           "grade": 1
         }
       ],
@@ -18457,6 +18825,14 @@
         {
           "id": "kali-br",
           "grade": 1
+        },
+        {
+          "id": "ign",
+          "grade": 1
+        },
+        {
+          "id": "nat-c",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -18496,6 +18872,10 @@
         },
         {
           "id": "anac",
+          "grade": 1
+        },
+        {
+          "id": "lyc",
           "grade": 1
         }
       ],
@@ -18537,6 +18917,14 @@
         {
           "id": "cina",
           "grade": 1
+        },
+        {
+          "id": "ant-c",
+          "grade": 2
+        },
+        {
+          "id": "ant-t",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -19929,6 +20317,14 @@
         {
           "id": "hyos",
           "grade": 1
+        },
+        {
+          "id": "apis",
+          "grade": 1
+        },
+        {
+          "id": "nux-v",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -20027,6 +20423,14 @@
         },
         {
           "id": "calc-c",
+          "grade": 1
+        },
+        {
+          "id": "phos",
+          "grade": 1
+        },
+        {
+          "id": "puls",
           "grade": 1
         }
       ],
@@ -20756,6 +21160,10 @@
         {
           "id": "ph-ac",
           "grade": 1
+        },
+        {
+          "id": "ign",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -21260,6 +21668,14 @@
         {
           "id": "tarent",
           "grade": 1
+        },
+        {
+          "id": "ambr",
+          "grade": 1
+        },
+        {
+          "id": "graph",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -21299,6 +21715,14 @@
         },
         {
           "id": "lyc",
+          "grade": 1
+        },
+        {
+          "id": "ars-alb",
+          "grade": 1
+        },
+        {
+          "id": "phos",
           "grade": 1
         }
       ],
@@ -22059,6 +22483,10 @@
         },
         {
           "id": "nat-c",
+          "grade": 1
+        },
+        {
+          "id": "rhod",
           "grade": 1
         }
       ],
@@ -23060,6 +23488,10 @@
         {
           "id": "arg-n",
           "grade": 1
+        },
+        {
+          "id": "lyc",
+          "grade": 1
         }
       ],
       "rubricType": "differential"
@@ -23079,6 +23511,10 @@
         },
         {
           "id": "cham",
+          "grade": 1
+        },
+        {
+          "id": "cocc",
           "grade": 1
         }
       ],
@@ -23858,6 +24294,10 @@
         },
         {
           "id": "ph-ac",
+          "grade": 1
+        },
+        {
+          "id": "ign",
           "grade": 1
         }
       ],
@@ -34262,6 +34702,18 @@
         {
           "id": "anac",
           "grade": 1
+        },
+        {
+          "id": "ph-ac",
+          "grade": 2
+        },
+        {
+          "id": "nux-v",
+          "grade": 2
+        },
+        {
+          "id": "calc-p",
+          "grade": 2
         }
       ],
       "rubricType": "keynote"
@@ -34411,6 +34863,10 @@
         },
         {
           "id": "plat",
+          "grade": 1
+        },
+        {
+          "id": "nux-m",
           "grade": 1
         }
       ],
