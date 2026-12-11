@@ -116,6 +116,21 @@
       "potency": {
         "acute": "30C every 2-3h, or apply the mother tincture/lotion externally",
         "chronic": "-"
+      },
+      "modalities": {
+        "worse": [
+          "cold air",
+          "touch",
+          "snow air",
+          "water",
+          "wet",
+          "night"
+        ],
+        "better": [
+          "lying down",
+          "rubbing",
+          "warmth"
+        ]
       }
     },
     {
@@ -210,6 +225,19 @@
       "potency": {
         "acute": "-",
         "chronic": "6X or 30C, constitutional case needed"
+      },
+      "modalities": {
+        "worse": [
+          "cold damp weather",
+          "change of weather",
+          "overexertion",
+          "beginning to move"
+        ],
+        "better": [
+          "warmth",
+          "continued motion",
+          "warm applications"
+        ]
       }
     },
     {
@@ -1674,7 +1702,22 @@
         "acute": "-",
         "chronic": "1M single dose, only under experienced practitioner supervision"
       },
-      "maxScore": 14
+      "maxScore": 14,
+      "modalities": {
+        "worse": [
+          "cold, drafts",
+          "open air",
+          "change of weather",
+          "night",
+          "exertion",
+          "touch"
+        ],
+        "better": [
+          "open air for some",
+          "dry, mountain air",
+          "motion"
+        ]
+      }
     },
     {
       "id": "calc-p",
@@ -1728,7 +1771,20 @@
         "acute": "-",
         "chronic": "200C weekly to 1M single dose, constitutional case needed"
       },
-      "maxScore": 12
+      "maxScore": 12,
+      "modalities": {
+        "worse": [
+          "cold damp changeable weather",
+          "exertion",
+          "mental effort",
+          "wet weather"
+        ],
+        "better": [
+          "warm dry weather",
+          "summer",
+          "lying down"
+        ]
+      }
     },
     {
       "id": "calc-c",
@@ -3572,7 +3628,22 @@
         "chronic": "200C occasional dose"
       },
       "maxScore": 13,
-      "clinicalPearl": "Argentum Nitricum fits anxious, impulsive, hurried individuals with anticipatory anxiety before events, accompanied by diarrhea or trembling, and a craving for sweets that disagree and cause bloating. Vertigo on looking down from a height is characteristic, along with a tendency to irrational fears and a sense that time is passing too quickly."
+      "clinicalPearl": "Argentum Nitricum fits anxious, impulsive, hurried individuals with anticipatory anxiety before events, accompanied by diarrhea or trembling, and a craving for sweets that disagree and cause bloating. Vertigo on looking down from a height is characteristic, along with a tendency to irrational fears and a sense that time is passing too quickly.",
+      "modalities": {
+        "worse": [
+          "warmth, warm room",
+          "sweets",
+          "anticipation, excitement",
+          "night",
+          "looking down from height"
+        ],
+        "better": [
+          "open air",
+          "cold",
+          "pressure, bandaging",
+          "eructations"
+        ]
+      }
     },
     {
       "id": "staph",
@@ -3774,7 +3845,22 @@
         "chronic": "200C occasional dose"
       },
       "maxScore": 11,
-      "clinicalPearl": "Chelidonium is a key liver remedy, indicated for right-sided complaints with pain radiating to the right shoulder blade or scapula. Stools are clay-colored, digestion is markedly disturbed by fatty food, and there is a strong desire for hot drinks and hot food, which relieve. Jaundice, biliary colic, and sluggish digestion with a yellow-coated tongue are classically covered."
+      "clinicalPearl": "Chelidonium is a key liver remedy, indicated for right-sided complaints with pain radiating to the right shoulder blade or scapula. Stools are clay-colored, digestion is markedly disturbed by fatty food, and there is a strong desire for hot drinks and hot food, which relieve. Jaundice, biliary colic, and sluggish digestion with a yellow-coated tongue are classically covered.",
+      "modalities": {
+        "worse": [
+          "right-sided, right shoulder-blade pain",
+          "early morning, 4 am",
+          "change of weather",
+          "motion",
+          "cold"
+        ],
+        "better": [
+          "hot drinks, hot food",
+          "eating",
+          "pressure",
+          "after milk"
+        ]
+      }
     },
     {
       "id": "nat-sulph",
@@ -3892,7 +3978,21 @@
         "acute": "30C after meals 2-3x daily",
         "chronic": "-"
       },
-      "maxScore": 8.5
+      "maxScore": 8.5,
+      "modalities": {
+        "worse": [
+          "night",
+          "lying down",
+          "after eating",
+          "fats",
+          "midnight"
+        ],
+        "better": [
+          "motion",
+          "warmth",
+          "eructation"
+        ]
+      }
     },
     {
       "id": "iris",
@@ -3942,7 +4042,20 @@
         "acute": "30C 2-3x daily",
         "chronic": "200C occasional dose"
       },
-      "maxScore": 11
+      "maxScore": 11,
+      "modalities": {
+        "worse": [
+          "night",
+          "rest",
+          "evening",
+          "morning",
+          "motion"
+        ],
+        "better": [
+          "continued gentle motion",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "lil-tig",
@@ -3999,7 +4112,21 @@
         "acute": "30C during acute flare",
         "chronic": "200C occasional dose"
       },
-      "maxScore": 12.5
+      "maxScore": 12.5,
+      "modalities": {
+        "worse": [
+          "warm room",
+          "consolation",
+          "evening",
+          "walking",
+          "lying"
+        ],
+        "better": [
+          "open air",
+          "pressure",
+          "motion"
+        ]
+      }
     },
     {
       "id": "aloe",
@@ -4056,7 +4183,20 @@
         "acute": "30C 2-3x daily",
         "chronic": "200C occasional dose"
       },
-      "maxScore": 13.5
+      "maxScore": 13.5,
+      "modalities": {
+        "worse": [
+          "hot dry weather",
+          "after eating or drinking",
+          "standing",
+          "early morning, driving out of bed"
+        ],
+        "better": [
+          "cold",
+          "cold applications",
+          "passing flatus"
+        ]
+      }
     },
     {
       "id": "graph",
@@ -4251,7 +4391,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 20
+      "maxScore": 20,
+      "modalities": {
+        "worse": [
+          "cold",
+          "damp",
+          "menses",
+          "night",
+          "emotion",
+          "pregnancy"
+        ],
+        "better": [
+          "warmth",
+          "open air",
+          "eating",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "aesc",
@@ -4310,7 +4466,20 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 20
+      "maxScore": 20,
+      "modalities": {
+        "worse": [
+          "standing, walking",
+          "after eating",
+          "cold air",
+          "stooping",
+          "morning on waking"
+        ],
+        "better": [
+          "cool open air",
+          "rest"
+        ]
+      }
     },
     {
       "id": "aeth",
@@ -4365,7 +4534,22 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 18
+      "maxScore": 18,
+      "modalities": {
+        "worse": [
+          "milk",
+          "heat",
+          "warm weather",
+          "evening",
+          "mental exertion"
+        ],
+        "better": [
+          "open air",
+          "cool",
+          "after vomiting",
+          "lying on back"
+        ]
+      }
     },
     {
       "id": "agar",
@@ -4433,7 +4617,21 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 20
+      "maxScore": 20,
+      "modalities": {
+        "worse": [
+          "cold, cold air",
+          "before thunderstorm",
+          "after coition",
+          "pressure on spine",
+          "mental exertion"
+        ],
+        "better": [
+          "gentle motion",
+          "slow walking",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "agn",
@@ -4542,7 +4740,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 18
+      "maxScore": 18,
+      "modalities": {
+        "worse": [
+          "evening",
+          "warm room",
+          "damp weather",
+          "spring and August"
+        ],
+        "better": [
+          "open air",
+          "cold room",
+          "motion"
+        ]
+      }
     },
     {
       "id": "alum",
@@ -4606,7 +4817,22 @@
         "chronic": "200C to 1M, constitutional case needed"
       },
       "maxScore": 22,
-      "clinicalPearl": "Alumina is especially useful in elderly, infants, and sedentary individuals with complete absence of desire for stool despite large accumulation, requiring great straining even for soft stool. There is marked slowness of mental and physical function, a sensation as though time passes too slowly, and characteristic dryness of mucous membranes with cravings for indigestible substances like chalk or starch."
+      "clinicalPearl": "Alumina is especially useful in elderly, infants, and sedentary individuals with complete absence of desire for stool despite large accumulation, requiring great straining even for soft stool. There is marked slowness of mental and physical function, a sensation as though time passes too slowly, and characteristic dryness of mucous membranes with cravings for indigestible substances like chalk or starch.",
+      "modalities": {
+        "worse": [
+          "potatoes",
+          "dry weather, dry heat",
+          "morning on waking",
+          "alternate days",
+          "cold"
+        ],
+        "better": [
+          "cold washing",
+          "damp weather",
+          "open air",
+          "eating"
+        ]
+      }
     },
     {
       "id": "ambr",
@@ -4665,7 +4891,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.5
+      "maxScore": 16.5,
+      "modalities": {
+        "worse": [
+          "presence of strangers",
+          "music",
+          "warm room",
+          "reading aloud",
+          "excitement"
+        ],
+        "better": [
+          "slow walking",
+          "open air",
+          "cold"
+        ]
+      }
     },
     {
       "id": "am-c",
@@ -4723,7 +4963,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 18
+      "maxScore": 18,
+      "modalities": {
+        "worse": [
+          "cold wet weather",
+          "washing",
+          "morning, 3-4 am",
+          "menses"
+        ],
+        "better": [
+          "dry weather",
+          "lying on abdomen",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "am-m",
@@ -4787,7 +5040,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 22
+      "maxScore": 22,
+      "modalities": {
+        "worse": [
+          "cold damp weather",
+          "sitting",
+          "morning",
+          "menses"
+        ],
+        "better": [
+          "walking, motion",
+          "open air",
+          "lying on side"
+        ]
+      }
     },
     {
       "id": "amyl-n",
@@ -4858,7 +5124,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 26
+      "maxScore": 26,
+      "modalities": {
+        "worse": [
+          "heat",
+          "excitement",
+          "emotion",
+          "exertion"
+        ],
+        "better": [
+          "cold",
+          "open air",
+          "rest"
+        ]
+      }
     },
     {
       "id": "anac",
@@ -4939,7 +5218,21 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 30
+      "maxScore": 30,
+      "modalities": {
+        "worse": [
+          "mental exertion",
+          "emptiness of stomach",
+          "motion",
+          "cold"
+        ],
+        "better": [
+          "eating",
+          "rubbing",
+          "warm applications",
+          "lying down"
+        ]
+      }
     },
     {
       "id": "anthr",
@@ -5059,7 +5352,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 22
+      "maxScore": 22,
+      "modalities": {
+        "worse": [
+          "heat of sun",
+          "cold bathing",
+          "overeating",
+          "evening, night",
+          "warm room"
+        ],
+        "better": [
+          "open air",
+          "rest",
+          "moist warm air"
+        ]
+      }
     },
     {
       "id": "apoc",
@@ -5192,7 +5499,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 17
+      "maxScore": 17,
+      "modalities": {
+        "worse": [
+          "morning",
+          "exertion of voice",
+          "cold",
+          "touch"
+        ],
+        "better": [
+          "rest",
+          "open air"
+        ]
+      }
     },
     {
       "id": "arum-t",
@@ -5250,7 +5569,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 15.799999999999999
+      "maxScore": 15.799999999999999,
+      "modalities": {
+        "worse": [
+          "lying down",
+          "warm room",
+          "night",
+          "humid weather",
+          "speaking, singing"
+        ],
+        "better": [
+          "open air",
+          "motion"
+        ]
+      }
     },
     {
       "id": "asar",
@@ -5316,7 +5648,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15.799999999999999
+      "maxScore": 15.799999999999999,
+      "modalities": {
+        "worse": [
+          "noise",
+          "touch",
+          "cold dry weather",
+          "fixed idea"
+        ],
+        "better": [
+          "wet weather",
+          "washing",
+          "open air",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "aster",
@@ -5517,7 +5863,19 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 18.5
+      "maxScore": 18.5,
+      "modalities": {
+        "worse": [
+          "damp",
+          "motion",
+          "morning",
+          "closed room"
+        ],
+        "better": [
+          "open air",
+          "rest"
+        ]
+      }
     },
     {
       "id": "bar-c",
@@ -5593,7 +5951,22 @@
         "chronic": "200C to 1M, constitutional case needed"
       },
       "maxScore": 22.799999999999997,
-      "clinicalPearl": "Baryta Carbonica suits children with delayed physical or mental development, or elderly individuals with premature decline, marked by timidity, shyness around strangers, and a tendency to hide behind others. Glandular swellings, especially tonsils, are common, and there is often forgetfulness with a childlike dependency regardless of the patient's actual age."
+      "clinicalPearl": "Baryta Carbonica suits children with delayed physical or mental development, or elderly individuals with premature decline, marked by timidity, shyness around strangers, and a tendency to hide behind others. Glandular swellings, especially tonsils, are common, and there is often forgetfulness with a childlike dependency regardless of the patient's actual age.",
+      "modalities": {
+        "worse": [
+          "cold",
+          "damp",
+          "thinking of the complaint",
+          "washing",
+          "lying on painful side",
+          "after eating"
+        ],
+        "better": [
+          "walking in open air",
+          "warmth",
+          "dry weather"
+        ]
+      }
     },
     {
       "id": "benz-ac",
@@ -5715,7 +6088,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.4
+      "maxScore": 16.4,
+      "modalities": {
+        "worse": [
+          "motion",
+          "standing",
+          "jar",
+          "urinating"
+        ],
+        "better": [
+          "rest",
+          "lying"
+        ]
+      }
     },
     {
       "id": "bism",
@@ -5765,7 +6150,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 14.5
+      "maxScore": 14.5,
+      "modalities": {
+        "worse": [
+          "after eating",
+          "cold",
+          "night"
+        ],
+        "better": [
+          "cold drinks",
+          "cold water",
+          "motion"
+        ]
+      }
     },
     {
       "id": "bor",
@@ -5831,7 +6228,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15.6
+      "maxScore": 15.6,
+      "modalities": {
+        "worse": [
+          "downward motion",
+          "warm weather",
+          "cold",
+          "noise",
+          "after nursing"
+        ],
+        "better": [
+          "pressure",
+          "evening",
+          "rest"
+        ]
+      }
     },
     {
       "id": "bov",
@@ -5934,7 +6345,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 12.5
+      "maxScore": 12.5,
+      "modalities": {
+        "worse": [
+          "warm room",
+          "lying on left side",
+          "at seashore",
+          "cold",
+          "wind"
+        ],
+        "better": [
+          "motion",
+          "at sea",
+          "eating"
+        ]
+      }
     },
     {
       "id": "cact",
@@ -6008,7 +6433,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 21.8
+      "maxScore": 21.8,
+      "modalities": {
+        "worse": [
+          "lying on left side",
+          "walking",
+          "night",
+          "exertion",
+          "cold",
+          "menses"
+        ],
+        "better": [
+          "open air",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "calad",
@@ -6070,7 +6509,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 20.6
+      "maxScore": 20.6,
+      "modalities": {
+        "worse": [
+          "warmth of bed",
+          "tobacco smoke",
+          "sleep",
+          "evening"
+        ],
+        "better": [
+          "open air",
+          "sweating",
+          "rest"
+        ]
+      }
     },
     {
       "id": "calc-ars",
@@ -6173,7 +6625,19 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 14
+      "maxScore": 14,
+      "modalities": {
+        "worse": [
+          "damp cloudy weather",
+          "heat",
+          "touch"
+        ],
+        "better": [
+          "warmth",
+          "rest",
+          "lying"
+        ]
+      }
     },
     {
       "id": "camph",
@@ -6231,7 +6695,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 14.4
+      "maxScore": 14.4,
+      "modalities": {
+        "worse": [
+          "motion",
+          "cold air",
+          "night",
+          "uncovering"
+        ],
+        "better": [
+          "warmth",
+          "sweating",
+          "open air for some"
+        ]
+      }
     },
     {
       "id": "cann-i",
@@ -6284,7 +6761,20 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.5
+      "maxScore": 16.5,
+      "modalities": {
+        "worse": [
+          "morning",
+          "night",
+          "wine",
+          "tea",
+          "closing the eyes"
+        ],
+        "better": [
+          "rest",
+          "open air"
+        ]
+      }
     },
     {
       "id": "cann-s",
@@ -6384,7 +6874,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16
+      "maxScore": 16,
+      "modalities": {
+        "worse": [
+          "cold air",
+          "uncovering",
+          "draught",
+          "after drinking",
+          "night"
+        ],
+        "better": [
+          "heat",
+          "eating",
+          "warm applications",
+          "motion"
+        ]
+      }
     },
     {
       "id": "carb-an",
@@ -6444,7 +6949,19 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 15.799999999999999
+      "maxScore": 15.799999999999999,
+      "modalities": {
+        "worse": [
+          "cold",
+          "exertion",
+          "touching",
+          "night"
+        ],
+        "better": [
+          "warmth",
+          "rest"
+        ]
+      }
     },
     {
       "id": "carb-ac",
@@ -6547,7 +7064,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.5
+      "maxScore": 16.5,
+      "modalities": {
+        "worse": [
+          "cold",
+          "menses",
+          "exertion"
+        ],
+        "better": [
+          "warmth",
+          "rest",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "caust",
@@ -6693,7 +7222,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 13.7
+      "maxScore": 13.7,
+      "modalities": {
+        "worse": [
+          "touch",
+          "jar",
+          "noise",
+          "cold",
+          "tobacco smoke"
+        ],
+        "better": [
+          "rest",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "cina",
@@ -6813,7 +7355,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16
+      "maxScore": 16,
+      "modalities": {
+        "worse": [
+          "high altitude",
+          "ascending",
+          "cold",
+          "speaking",
+          "water"
+        ],
+        "better": [
+          "open air",
+          "descending",
+          "rapid motion",
+          "wine"
+        ]
+      }
     },
     {
       "id": "cocc",
@@ -6888,7 +7445,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 21
+      "maxScore": 21,
+      "modalities": {
+        "worse": [
+          "motion (car, ship)",
+          "loss of sleep",
+          "night watching",
+          "eating, smell of food",
+          "emotions",
+          "cold open air"
+        ],
+        "better": [
+          "lying quietly",
+          "sitting up",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "coff",
@@ -6945,7 +7517,23 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 14.4
+      "maxScore": 14.4,
+      "modalities": {
+        "worse": [
+          "excitement",
+          "joyous surprise",
+          "noise",
+          "cold open air",
+          "strong odors",
+          "night"
+        ],
+        "better": [
+          "lying quietly",
+          "warmth",
+          "sleep",
+          "holding ice in mouth"
+        ]
+      }
     },
     {
       "id": "colch",
@@ -7017,7 +7605,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 19
+      "maxScore": 19,
+      "modalities": {
+        "worse": [
+          "smell of cooking food",
+          "motion",
+          "touch",
+          "cold damp weather",
+          "autumn",
+          "evening, night"
+        ],
+        "better": [
+          "warmth",
+          "rest",
+          "bending double",
+          "stooping"
+        ]
+      }
     },
     {
       "id": "collin",
@@ -7288,7 +7892,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 14.5
+      "maxScore": 14.5,
+      "modalities": {
+        "worse": [
+          "morning",
+          "fasting",
+          "warm room",
+          "looking at an object"
+        ],
+        "better": [
+          "open air",
+          "eating"
+        ]
+      }
     },
     {
       "id": "crot-h",
@@ -7346,7 +7962,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 19
+      "maxScore": 19,
+      "modalities": {
+        "worse": [
+          "left side",
+          "sleep",
+          "spring",
+          "morning",
+          "warmth"
+        ],
+        "better": [
+          "open air",
+          "cold"
+        ]
+      }
     },
     {
       "id": "crot-t",
@@ -7409,7 +8038,20 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 15
+      "maxScore": 15,
+      "modalities": {
+        "worse": [
+          "touch",
+          "eating or drinking",
+          "summer",
+          "night"
+        ],
+        "better": [
+          "lying on back",
+          "fasting",
+          "rubbing lightly"
+        ]
+      }
     },
     {
       "id": "cupr",
@@ -7469,7 +8111,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15.799999999999999
+      "maxScore": 15.799999999999999,
+      "modalities": {
+        "worse": [
+          "vomiting",
+          "cold",
+          "touch",
+          "night",
+          "before menses",
+          "emotion"
+        ],
+        "better": [
+          "cold drinks",
+          "perspiration",
+          "drinking cold water"
+        ]
+      }
     },
     {
       "id": "cycl",
@@ -7531,7 +8188,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15
+      "maxScore": 15,
+      "modalities": {
+        "worse": [
+          "cold",
+          "open air",
+          "fat food",
+          "resting",
+          "after sleep"
+        ],
+        "better": [
+          "warmth",
+          "motion",
+          "rubbing"
+        ]
+      }
     },
     {
       "id": "dig",
@@ -7587,7 +8258,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15.2
+      "maxScore": 15.2,
+      "modalities": {
+        "worse": [
+          "rising up",
+          "motion",
+          "noise",
+          "after eating",
+          "left side"
+        ],
+        "better": [
+          "rest",
+          "open air",
+          "fasting",
+          "sitting"
+        ]
+      }
     },
     {
       "id": "dios",
@@ -7645,7 +8331,21 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 13
+      "maxScore": 13,
+      "modalities": {
+        "worse": [
+          "bending forward",
+          "lying",
+          "night",
+          "afternoon"
+        ],
+        "better": [
+          "bending backward",
+          "standing erect",
+          "motion",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "diph",
@@ -8065,7 +8765,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 21.200000000000003
+      "maxScore": 21.200000000000003,
+      "modalities": {
+        "worse": [
+          "warmth",
+          "night",
+          "alcohol",
+          "hot weather"
+        ],
+        "better": [
+          "cold",
+          "cold washing",
+          "open air",
+          "motion"
+        ]
+      }
     },
     {
       "id": "glon",
@@ -8148,7 +8862,23 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 24
+      "maxScore": 24,
+      "modalities": {
+        "worse": [
+          "sun",
+          "heat",
+          "jar",
+          "lying down",
+          "stooping",
+          "stimulants",
+          "morning"
+        ],
+        "better": [
+          "open air",
+          "cold",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "ham",
@@ -8203,7 +8933,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.5
+      "maxScore": 16.5,
+      "modalities": {
+        "worse": [
+          "warmth",
+          "pressure",
+          "motion",
+          "touch"
+        ],
+        "better": [
+          "rest",
+          "cold"
+        ]
+      }
     },
     {
       "id": "hell",
@@ -8266,7 +9008,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16
+      "maxScore": 16,
+      "modalities": {
+        "worse": [
+          "night",
+          "cold",
+          "exertion",
+          "afternoon, 4-8 pm"
+        ],
+        "better": [
+          "warmth",
+          "lying"
+        ]
+      }
     },
     {
       "id": "helon",
@@ -8330,7 +9084,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 20.6
+      "maxScore": 20.6,
+      "modalities": {
+        "worse": [
+          "motion",
+          "exertion",
+          "touch"
+        ],
+        "better": [
+          "occupied",
+          "distraction",
+          "lying"
+        ]
+      }
     },
     {
       "id": "hyos",
@@ -8538,7 +9304,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.4
+      "maxScore": 16.4,
+      "modalities": {
+        "worse": [
+          "warmth, heat",
+          "warm room",
+          "fasting",
+          "right side",
+          "wet weather"
+        ],
+        "better": [
+          "open air",
+          "motion",
+          "eating"
+        ]
+      }
     },
     {
       "id": "ip",
@@ -8810,7 +9590,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.6
+      "maxScore": 16.6,
+      "modalities": {
+        "worse": [
+          "motion",
+          "leaning forward",
+          "cold",
+          "looking down",
+          "afternoon, evening"
+        ],
+        "better": [
+          "rest",
+          "sitting upright",
+          "warmth",
+          "bending forward"
+        ]
+      }
     },
     {
       "id": "kreos",
@@ -8881,7 +9676,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 20.400000000000002
+      "maxScore": 20.400000000000002,
+      "modalities": {
+        "worse": [
+          "rest",
+          "cold",
+          "night",
+          "lying",
+          "after eating"
+        ],
+        "better": [
+          "warmth",
+          "motion",
+          "hot food"
+        ]
+      }
     },
     {
       "id": "lach",
@@ -9034,7 +9843,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.5
+      "maxScore": 16.5,
+      "modalities": {
+        "worse": [
+          "cold",
+          "touch",
+          "jar",
+          "night",
+          "morning",
+          "menses",
+          "alternate sides"
+        ],
+        "better": [
+          "warmth",
+          "open air",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "lac-d",
@@ -9143,7 +9968,22 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 13.799999999999999
+      "maxScore": 13.799999999999999,
+      "modalities": {
+        "worse": [
+          "warmth of bed",
+          "night",
+          "walking",
+          "motion",
+          "wine"
+        ],
+        "better": [
+          "cold",
+          "cold bathing",
+          "cold applications",
+          "rest"
+        ]
+      }
     },
     {
       "id": "lob",
@@ -9329,7 +10169,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 19
+      "maxScore": 19,
+      "modalities": {
+        "worse": [
+          "change of weather",
+          "cold",
+          "night",
+          "touch",
+          "after eating",
+          "rest"
+        ],
+        "better": [
+          "warm air",
+          "motion",
+          "walking",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "mag-m",
@@ -9395,7 +10251,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 18.400000000000002
+      "maxScore": 18.400000000000002,
+      "modalities": {
+        "worse": [
+          "night",
+          "lying on right side",
+          "sea shore",
+          "touch",
+          "before menses"
+        ],
+        "better": [
+          "pressure",
+          "open air",
+          "motion",
+          "hard pressure"
+        ]
+      }
     },
     {
       "id": "mag-p",
@@ -9547,7 +10418,23 @@
         "acute": "-",
         "chronic": "1M single dose, only under experienced practitioner supervision"
       },
-      "maxScore": 15.6
+      "maxScore": 15.6,
+      "modalities": {
+        "worse": [
+          "damp weather",
+          "night",
+          "sunrise to sunset",
+          "change of weather",
+          "sitting",
+          "rest"
+        ],
+        "better": [
+          "lying on abdomen",
+          "knee-chest position",
+          "dry weather",
+          "pressure"
+        ]
+      }
     },
     {
       "id": "melil",
@@ -10027,7 +10914,20 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 13.7
+      "maxScore": 13.7,
+      "modalities": {
+        "worse": [
+          "damp",
+          "moist cold",
+          "before midnight",
+          "motion",
+          "touch"
+        ],
+        "better": [
+          "lying on back",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "murx",
@@ -10136,7 +11036,19 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 16.5
+      "maxScore": 16.5,
+      "modalities": {
+        "worse": [
+          "emotion",
+          "lying on left side",
+          "morning",
+          "sleep"
+        ],
+        "better": [
+          "open air",
+          "rest"
+        ]
+      }
     },
     {
       "id": "nat-c",
@@ -10223,7 +11135,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 26.400000000000002
+      "maxScore": 26.400000000000002,
+      "modalities": {
+        "worse": [
+          "sun, heat of sun",
+          "mental exertion",
+          "thunderstorm",
+          "music",
+          "draught",
+          "milk",
+          "cold"
+        ],
+        "better": [
+          "gentle motion",
+          "open air",
+          "rest"
+        ]
+      }
     },
     {
       "id": "nit-ac",
@@ -10367,7 +11295,24 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15
+      "maxScore": 15,
+      "modalities": {
+        "worse": [
+          "cold, cold wet weather",
+          "washing",
+          "drafts",
+          "riding in a car",
+          "lying on painful side",
+          "eating",
+          "evening"
+        ],
+        "better": [
+          "warmth",
+          "lying in warm room",
+          "tight bandage",
+          "dry warm weather"
+        ]
+      }
     },
     {
       "id": "op",
@@ -10446,7 +11391,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 24.400000000000002
+      "maxScore": 24.400000000000002,
+      "modalities": {
+        "worse": [
+          "heat",
+          "sleep, after sleep",
+          "fright",
+          "alcohol",
+          "during perspiration"
+        ],
+        "better": [
+          "cold",
+          "walking",
+          "uncovering",
+          "cold applications"
+        ]
+      }
     },
     {
       "id": "petr",
@@ -10728,7 +11688,23 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 15.799999999999999
+      "maxScore": 15.799999999999999,
+      "modalities": {
+        "worse": [
+          "damp, rainy weather",
+          "night",
+          "motion",
+          "swallowing hot drinks",
+          "cold, change of weather",
+          "right side"
+        ],
+        "better": [
+          "dry weather",
+          "rest",
+          "lying on abdomen",
+          "cold drinks"
+        ]
+      }
     },
     {
       "id": "pic-ac",
@@ -10828,7 +11804,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15
+      "maxScore": 15,
+      "modalities": {
+        "worse": [
+          "evening",
+          "pressure of clothing",
+          "touch",
+          "standing",
+          "sitting",
+          "solitude"
+        ],
+        "better": [
+          "motion",
+          "walking",
+          "sunshine",
+          "stretching"
+        ]
+      }
     },
     {
       "id": "plb",
@@ -10913,7 +11905,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 26.299999999999997
+      "maxScore": 26.299999999999997,
+      "modalities": {
+        "worse": [
+          "night",
+          "motion",
+          "touch",
+          "cold"
+        ],
+        "better": [
+          "rubbing",
+          "hard pressure",
+          "lying",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "psor",
@@ -10989,7 +11995,23 @@
         "acute": "-",
         "chronic": "1M single dose, only under experienced practitioner supervision"
       },
-      "maxScore": 17
+      "maxScore": 17,
+      "modalities": {
+        "worse": [
+          "cold",
+          "open air",
+          "change of weather",
+          "uncovering",
+          "winter",
+          "fasting"
+        ],
+        "better": [
+          "warmth",
+          "hot food",
+          "lying with head low",
+          "sweating"
+        ]
+      }
     },
     {
       "id": "ran-b",
@@ -11044,7 +12066,23 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 13.799999999999999
+      "maxScore": 13.799999999999999,
+      "modalities": {
+        "worse": [
+          "damp, cold weather",
+          "change of weather",
+          "touch",
+          "motion",
+          "stooping",
+          "alcohol",
+          "evening"
+        ],
+        "better": [
+          "lying",
+          "sitting upright",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "rat",
@@ -11202,7 +12240,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 14.4
+      "maxScore": 14.4,
+      "modalities": {
+        "worse": [
+          "before thunderstorm, storm",
+          "approaching storm",
+          "wet cold weather",
+          "rest",
+          "night",
+          "wind"
+        ],
+        "better": [
+          "motion",
+          "after storm breaks",
+          "warmth",
+          "dry weather"
+        ]
+      }
     },
     {
       "id": "rumx",
@@ -11262,7 +12316,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 12.9
+      "maxScore": 12.9,
+      "modalities": {
+        "worse": [
+          "inhaling cold air",
+          "night, 2-5 am",
+          "undressing",
+          "change of air",
+          "talking"
+        ],
+        "better": [
+          "covering the larynx",
+          "warm",
+          "lying on back",
+          "wrapping up"
+        ]
+      }
     },
     {
       "id": "ruta",
@@ -11321,7 +12390,22 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 14.4
+      "maxScore": 14.4,
+      "modalities": {
+        "worse": [
+          "cold, damp weather",
+          "lying",
+          "exertion",
+          "bending",
+          "strain of eyes"
+        ],
+        "better": [
+          "motion",
+          "rubbing",
+          "lying on back",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "sabad",
@@ -11368,7 +12452,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 12.5
+      "maxScore": 12.5,
+      "modalities": {
+        "worse": [
+          "cold",
+          "before storm",
+          "full moon",
+          "spring",
+          "thinking of complaint"
+        ],
+        "better": [
+          "warm food and drinks",
+          "warmth",
+          "wrapping the head"
+        ]
+      }
     },
     {
       "id": "sabin",
@@ -11423,7 +12521,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 13.7
+      "maxScore": 13.7,
+      "modalities": {
+        "worse": [
+          "motion",
+          "warmth",
+          "heat of room",
+          "least movement",
+          "menses"
+        ],
+        "better": [
+          "cool open air",
+          "rest",
+          "cool"
+        ]
+      }
     },
     {
       "id": "samb",
@@ -11477,7 +12589,22 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 13.799999999999999
+      "maxScore": 13.799999999999999,
+      "modalities": {
+        "worse": [
+          "during sleep, on falling asleep",
+          "dry cold air",
+          "after midnight",
+          "lying with head low",
+          "eating, drinking"
+        ],
+        "better": [
+          "sitting up",
+          "motion",
+          "warm applications",
+          "drinking"
+        ]
+      }
     },
     {
       "id": "sang",
@@ -11672,7 +12799,21 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 18
+      "maxScore": 18,
+      "modalities": {
+        "worse": [
+          "urination (end)",
+          "spring",
+          "cold, damp",
+          "before menses",
+          "motion"
+        ],
+        "better": [
+          "lying on back",
+          "after urination",
+          "rest"
+        ]
+      }
     },
     {
       "id": "sec",
@@ -11737,7 +12878,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 21.200000000000003
+      "maxScore": 21.200000000000003,
+      "modalities": {
+        "worse": [
+          "warmth",
+          "covering",
+          "heat",
+          "touch",
+          "menses"
+        ],
+        "better": [
+          "cold",
+          "uncovering",
+          "fresh air",
+          "cold applications",
+          "rubbing"
+        ]
+      }
     },
     {
       "id": "sel",
@@ -11927,7 +13084,24 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 14.4
+      "maxScore": 14.4,
+      "modalities": {
+        "worse": [
+          "talking",
+          "using voice",
+          "lying on side",
+          "singing",
+          "warm drinks",
+          "exertion",
+          "morning"
+        ],
+        "better": [
+          "pressure",
+          "hard pressure",
+          "bending double",
+          "coughing and expectoration"
+        ]
+      }
     },
     {
       "id": "stram",
@@ -12060,7 +13234,20 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 13.2
+      "maxScore": 13.2,
+      "modalities": {
+        "worse": [
+          "coffee",
+          "cold air",
+          "warm drinks",
+          "morning",
+          "exertion"
+        ],
+        "better": [
+          "warmth",
+          "lying on painful side"
+        ]
+      }
     },
     {
       "id": "symph",
@@ -12155,7 +13342,19 @@
         "acute": "-",
         "chronic": "1M single dose, only under experienced practitioner supervision"
       },
-      "maxScore": 13.1
+      "maxScore": 13.1,
+      "modalities": {
+        "worse": [
+          "night",
+          "sunset to sunrise",
+          "seashore",
+          "heat of summer",
+          "hot weather"
+        ],
+        "better": [
+          "mountains"
+        ]
+      }
     },
     {
       "id": "tab",
@@ -12210,7 +13409,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 14.7
+      "maxScore": 14.7,
+      "modalities": {
+        "worse": [
+          "motion",
+          "opening eyes",
+          "cold",
+          "tobacco",
+          "least motion",
+          "noise"
+        ],
+        "better": [
+          "cold air",
+          "uncovering abdomen",
+          "cold applications",
+          "vomiting"
+        ]
+      }
     },
     {
       "id": "tarax",
@@ -12257,7 +13472,18 @@
         "acute": "30C 2-3x daily during episode",
         "chronic": "200C occasional dose if picture recurs"
       },
-      "maxScore": 10.7
+      "maxScore": 10.7,
+      "modalities": {
+        "worse": [
+          "cold",
+          "rest",
+          "night"
+        ],
+        "better": [
+          "motion",
+          "warmth"
+        ]
+      }
     },
     {
       "id": "tarent",
@@ -12319,7 +13545,23 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15
+      "maxScore": 15,
+      "modalities": {
+        "worse": [
+          "noise",
+          "touch",
+          "sunlight",
+          "approaching",
+          "periodic daily"
+        ],
+        "better": [
+          "music",
+          "rubbing",
+          "open air",
+          "smoking",
+          "bright colours"
+        ]
+      }
     },
     {
       "id": "tereb",
@@ -12413,7 +13655,22 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 11
+      "maxScore": 11,
+      "modalities": {
+        "worse": [
+          "night",
+          "closing eyes",
+          "thunderstorm",
+          "cold",
+          "motion",
+          "touch"
+        ],
+        "better": [
+          "open air",
+          "rest",
+          "opening eyes"
+        ]
+      }
     },
     {
       "id": "thlaspi",
@@ -12779,7 +14036,25 @@
         "acute": "30C for acute flare if applicable",
         "chronic": "200C to 1M, constitutional case needed"
       },
-      "maxScore": 15.2
+      "maxScore": 15.2,
+      "modalities": {
+        "worse": [
+          "wine",
+          "touch",
+          "noise",
+          "evening, night",
+          "before menses",
+          "sitting",
+          "suppressed discharges"
+        ],
+        "better": [
+          "motion",
+          "hard pressure",
+          "discharges appearing",
+          "eating",
+          "rubbing"
+        ]
+      }
     },
     {
       "id": "abrot",
